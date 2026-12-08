@@ -109,7 +109,7 @@ def render_blog_list(posts):
 def render_home_list(posts):
     sel = posts[:HOME_LIMIT]
     if not sel:
-        return '<p class="posts-empty">还没有文章，去 <a href="%s/">博客</a> 看看。</p>' % SITE
+        return '<p class="posts-empty">还没有文章，去 <a href="%s/blog/">博客</a> 看看。</p>' % SITE
     out = ['<ul class="posts">']
     for p in sel:
         out.append(
