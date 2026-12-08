@@ -1,0 +1,4 @@
+# 老链接兼容：博客从根路径迁到 /blog/
+/posts/*        /blog/posts/:splat    301
+/about.html     /blog/about.html      301
+/assets/*       /blog/assets/:splat   301

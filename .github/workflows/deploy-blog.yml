@@ -1,11 +1,8 @@
-name: Deploy blog to Cloudflare Pages
+name: Deploy site to Cloudflare Pages
 
 on:
   push:
     branches: [main]
-    paths:
-      - "blog/**"
-      - ".github/workflows/deploy-blog.yml"
   workflow_dispatch:
 
 concurrency:
@@ -26,5 +23,5 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy blog --project-name=gpgz-blog --branch=main
+          command: pages deploy . --project-name=gpgz-blog --branch=main --commit-dirty=true
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
