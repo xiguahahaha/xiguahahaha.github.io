@@ -208,24 +208,14 @@
   .posts-empty{padding:22px 2px;color:var(--faint);font-size:14px;border-bottom:1px solid var(--line)}
 
   /* ---------- 关于 ---------- */
-  .about{
-    display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:start
-  }
+  .about{max-width:66ch}
   .about p{margin:0 0 14px;font-size:15.5px;line-height:1.85;color:var(--muted)}
   .about p:last-child{margin-bottom:0}
   .about strong{color:var(--fg);font-weight:600}
-  .facts{
-    list-style:none;margin:0;padding:22px 24px;border-radius:var(--radius);
-    border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(18px)
-  }
-  .facts li{display:flex;gap:12px;justify-content:space-between;padding:11px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
-  .facts li:last-child{border-bottom:0}
-  .facts .k{color:var(--faint)}
-  .facts .v{color:var(--fg);font-family:var(--mono);font-size:12.5px;text-align:right}
 
   /* ---------- 页脚 ---------- */
   .mirror{
-    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;
     margin-bottom:26px
   }
   .mirror .m-label{
@@ -256,7 +246,6 @@
   }
 
   @media (max-width:820px){
-    .about{grid-template-columns:1fr}
     .post{display:block;padding:18px 2px}
     .post:hover{padding-left:8px}
     .post time{display:block;margin-bottom:7px}
@@ -274,6 +263,7 @@
     .cta{gap:10px}
     .btn{height:42px;padding:0 16px;font-size:14px}
     .sec-head{margin-bottom:20px}
+    .mirror{grid-template-columns:1fr}
   }
 </style>
 </head>
@@ -371,12 +361,6 @@
           <p>独立开发者。以前没有 AI 的时候，几个月才能做一坨屎；现在用上 AI 了，<strong>一天就能出好几坨屎</strong>，感谢 AI！</p>
           <p>这个站点同时承担两件事：作为我的个人主页，以及托管上面那些 App 上线应用商店所需的隐私政策页面。</p>
         </div>
-        <ul class="facts reveal">
-          <li><span class="k">正在做</span><span class="v">决策助手</span></li>
-          <li><span class="k">常用栈</span><span class="v">静态 · CF Workers</span></li>
-          <li><span class="k">博客</span><span class="v">gpgz.dpdns.org</span></li>
-          <li><span class="k">托管</span><span class="v">GitHub Pages</span></li>
-        </ul>
       </div>
     </section>
 
