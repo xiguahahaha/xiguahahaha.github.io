@@ -177,8 +177,9 @@ TEMPLATE = """<!DOCTYPE html>
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="{date}T00:00:00+08:00">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#0f1013" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#fbfaf6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f0f11" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317171a'/%3E%3Ccircle cx='16' cy='16' r='8.5' fill='none' stroke='%23edebe5' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='2.8' fill='%23f0703f'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="/blog/assets/style.css">
 </head>
 <body>
